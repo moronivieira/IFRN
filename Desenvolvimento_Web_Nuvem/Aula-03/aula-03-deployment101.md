@@ -4,7 +4,7 @@
 Aprender a gerenciar a implantação de aplicações com **Deployments**, lidando com atualizações sem indisponibilidade (*Rolling Updates*) e reversões (*Rollbacks*).
 
 <p align="center">
-  <img src="https://cdn.sanity.io/images/wlxwimgv/production/d6cf41b29589414b6dede9a30a5cb63eece006fd-1920x1080.jpg?w=1400&fit=max&auto=format" alt="Texto Alternativo" width="30%">
+  <img src="https://cdn.sanity.io/images/wlxwimgv/production/d6cf41b29589414b6dede9a30a5cb63eece006fd-1920x1080.jpg?w=1400&fit=max&auto=format" alt="Texto Alternativo" width="50%">
 </p>
 
 
