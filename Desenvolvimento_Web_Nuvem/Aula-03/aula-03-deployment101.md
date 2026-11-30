@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx:1.20
+        image: nginx:1.30
         ports:
         - containerPort: 80
 ```
@@ -40,9 +40,9 @@ kubectl get deployments
 ```
 
 ### 2. Atualizando a Versão da Aplicação (Rolling Update)
-Atualize a imagem do Nginx da versão `1.20` para a `1.21`:
+Atualize a imagem do Nginx da versão `1.30` para a `1.31.10`:
 ```bash
-kubectl set image deployment/web-app nginx=nginx:1.21 --record
+kubectl set image deployment/web-app nginx=nginx:1.31 --record
 kubectl rollout status deployment/web-app
 ```
 
@@ -56,8 +56,24 @@ Caso uma nova versão apresente problemas, reverta para a versão estável anter
 ```bash
 kubectl rollout undo deployment/web-app
 ```
+### 5. Ataulização o Deployment
+Atualizar os pods nginx para a versão nginx:1.31 para a versão nginx:1.30
+```
+kubectl set image deployment.v1.apps/web-app nginx=nginx:1.30
+```
 
-### 5. Exclusão dos Recursos
+### 6. Edite o deployment diretamente e mude para a imagem para nginx:1.31
+```
+kubectl edit deployment/web-app
+```
+
+### 7. Execute `kubectl get rs` para verificar que o Deployment atualizou os Pods. 
+```
+kubectl get rs
+```
+
+
+### 8. Exclusão dos Recursos
 ```bash
 kubectl delete deployment web-app
 ```
