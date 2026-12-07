@@ -55,7 +55,6 @@ spec:
     ports:
       - containerPort: 80
         name: http-web-svc
-
 ---
 apiVersion: v1
 kind: Service
