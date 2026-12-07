@@ -41,7 +41,7 @@ spec:
 ```
 
 ### 3. Definindo a porta
-```
+```yaml
 apiVersion: v1
 kind: Pod
 metadata:
@@ -71,7 +71,7 @@ spec:
 ```
 
 ### 4. Escolha da porta
-```
+```yaml
 apiVersion: v1
 kind: Service
 metadata:
@@ -92,7 +92,7 @@ spec:
 ```
 
 ### 5. Verificando os EndpointSlices
-```
+```bash
 kubectl get endpointslices -n <namespace>
 
 ```
