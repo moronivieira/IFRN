@@ -3,7 +3,11 @@
 ## Objetivos da Aula
 Expor aplicações web externamente ou internamente no cluster utilizando os tipos de **Services**: `ClusterIP`, `NodePort`, `LoadBalancer` e `Headless`.
 
-![Tipos de Services](./imagens/services_architecture.png)
+<p align="center">
+  <img src="https://zesty.co/wp-content/uploads/2025/03/service-1.png" alt="Services Kubernetes" width="50%">
+</p>
+
+
 
 ### 1. Criando um Service do tipo ClusterIP (Interno)
 ```yaml
