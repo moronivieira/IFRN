@@ -130,4 +130,11 @@ A saída deve ser o conteúdo do arquivo index.html do hostPath.
  Hello Kubernetes Storage
  ```
 
- 
+ ### 5. Delete o Pod
+ Exlua o Pod, o VolumePersistentClaim e o VolumePersistent para limpar o laboratório
+
+ ```bash
+kubectl delete pod task-pv-pod
+kubectl delete pvc task-pv-claim 
+kubectl delete pv task-pv-volume
+```
