@@ -24,7 +24,7 @@ Verifique o conteúdo do arquivo index.html
 ```Bash
 cat /mnt/data/index.html
 ```
-### 2. Crie um Volume Persistente no Kubernetes
+### 2. Crie um Volume Persistente no Cluster
 crie um <i>hostPath</i> PersistentVolume.
 Em uma cluster em produção, não é recomendado utilizar um hostpath.  Um administrador de cluster provisiona um recurso de rede como um disco persistente no Google Computing Engine (GKE), um compartilhamento NFS ou um volume na Amazon Elastic Block Store.
 
