@@ -1,7 +1,12 @@
 # Aula 05 - Configurando Volume no Pod
 
+
 ## Objetivos da Aula
 Compreender de forma prática a configuração de volumes em Pods Kubernetes
+
+<p align="center">
+  <img src="https://medium.com/@ravipatel.it/introduction-to-kubernetes-persistent-volumes-pv-and-persistent-volume-claims-pvc-2a7d0eff0a92" width="50%">
+
 
 ### 1. Crie um arquivo index.html 
 ```Bash
