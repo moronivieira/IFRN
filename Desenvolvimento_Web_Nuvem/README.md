@@ -14,7 +14,7 @@ Este repositório contém o material didático traduzido, estruturado e adaptado
 | **Aula 01** | Pods101 | Conceito de Pod, criação com Nginx, inspeção JSON, `exec` e múltiplos contêineres | [`aula-01-pods101.md`](./Aula-01/aula-01-pods101.md) |
 | **Aula 02** | ReplicaSet101 | Escalonamento, tolerância a falhas, seletores de rótulos e gerenciamento de réplicas | [`aula-02-replicaset101.md`](./Aula-02/aula-02-replicaset101.md) |
 | **Aula 03** | Deployment101 | Atualizações contínuas (*Rolling Updates*), revisões e *Rollbacks* sem indisponibilidade | [`aula-03-deployment101.md`](./Aula-03/aula-03-deployment101.md) |
-| **Aula 04** | ConfigMaps101 | Injeção de configurações em tempo de execução via Variáveis de Ambiente e Volumes | [`aula-04-configmaps101.md`](./Aula-04/aula-04-configmaps101.md) |
+| **Aula 04** | Services | Configuração de serviços para acesso à aplicação | [`aula-04-Services.md`](./Aula-04/aula-04-Services.md) |
 | **Aula 05** | Scheduler101 | Agendamento avançado de Pods: NodeAffinity, Taints, Tolerations e Seletores de Nós | [`aula-05-scheduler101.md`](./Aula-05/aula-05-scheduler101.md) |
 | **Aula 06** | Services101 | Exposição de aplicações: ClusterIP, NodePort, LoadBalancer, Headless e Discovery | [`aula-06-services101.md`](./Aula-06/aula-06-services101.md) |
 | **Aula 07** | StatefulSets101 | Gerenciamento de aplicações com estado, identidades de rede estáveis e Volumes PVC | [`aula-07-statefulsets101.md`](./Aula-07/aula-07-statefulsets101.md) |
