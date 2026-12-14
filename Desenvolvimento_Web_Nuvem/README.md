@@ -15,7 +15,7 @@ Este repositório contém o material didático traduzido, estruturado e adaptado
 | **Aula 02** | ReplicaSet101 | Escalonamento, tolerância a falhas, seletores de rótulos e gerenciamento de réplicas | [`aula-02-replicaset101.md`](./Aula-02/aula-02-replicaset101.md) |
 | **Aula 03** | Deployment101 | Atualizações contínuas (*Rolling Updates*), revisões e *Rollbacks* sem indisponibilidade | [`aula-03-deployment101.md`](./Aula-03/aula-03-deployment101.md) |
 | **Aula 04** | Services | Configuração de serviços para acesso à aplicação | [`aula-04-Services.md`](./Aula-04/aula-04-Services.md) |
-| **Aula 05** | Volumes | Criação de volumes para manter dados persistentes da aplicação | [`aula-05-Volumes.md`](./Aula-05/aula-05-Volumes.md) |
+| **Aula 05** | Volumes | Criação de volumes para manter dados persistentes da aplicação | [`aula-05-Volumes.md`](./Aula-05/Aula-05-Volumes.md) |
 | **Aula 06** | Services101 | Exposição de aplicações: ClusterIP, NodePort, LoadBalancer, Headless e Discovery | [`aula-06-services101.md`](./Aula-06/aula-06-services101.md) |
 | **Aula 07** | StatefulSets101 | Gerenciamento de aplicações com estado, identidades de rede estáveis e Volumes PVC | [`aula-07-statefulsets101.md`](./Aula-07/aula-07-statefulsets101.md) |
 | **Aula 08** | DaemonSet101 | Execução de agentes em cada nó do cluster para monitoramento e coleta de logs | [`aula-08-daemonset101.md`](./Aula-08/aula-08-daemonset101.md) |
